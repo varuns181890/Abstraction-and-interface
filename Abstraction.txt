@@ -1,0 +1,43 @@
+/*abstract class Bike {
+    abstract void sound();
+
+    void fuel() {
+        System.out.println("Petrol or Diesel");
+    }
+}
+
+class RoyalEnfield extends Bike {
+    void sound() {
+        System.out.println("Bullet: Produces more sound");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        RoyalEnfield re = new RoyalEnfield();
+        re.sound();
+        re.fuel();
+    }
+}*/
+/*
+interface Bank {
+    void bankName();
+    void InterestRate();
+}
+
+class BOI implements Bank{
+    public void bankName(){
+        System.out.println("Bank Name is BOI");
+    }
+    public void InterestRate(){
+        System.out.println("Interest Rate is 9.5%");
+    }
+}
+
+public class Main{
+    public static void main(String[] args){
+        Bank b = new BOI();
+        b.bankName();
+        b.InterestRate();
+    }
+}*/

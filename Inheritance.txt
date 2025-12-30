@@ -1,0 +1,22 @@
+/*
+interface Bank {
+    void bankName();
+    void InterestRate();
+}
+
+class BOI implements Bank{
+    public void bankName(){
+        System.out.println("Bank Name is BOI");
+    }
+    public void InterestRate(){
+        System.out.println("Interest Rate is 9.5%");
+    }
+}
+
+public class Main{
+    public static void main(String[] args){
+        Bank b = new BOI();
+        b.bankName();
+        b.InterestRate();
+    }
+}*/
